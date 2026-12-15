@@ -1,7 +1,7 @@
 import math
 
-from neural_networks.matrix import Matrix
-from neural_networks.utils import generate_random
+from utils import Matrix
+from utils.generate_random import generate_random
 
 
 class Layer:

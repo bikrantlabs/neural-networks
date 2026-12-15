@@ -1,4 +1,4 @@
-from neural_networks.matrix import Matrix
+from utils import Matrix
 
 from .layer import Layer
 

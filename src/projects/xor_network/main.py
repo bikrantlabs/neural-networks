@@ -1,7 +1,7 @@
 import random
 
-from neural_networks.core import Network, gradient_check
-from neural_networks.matrix import Matrix
+from core import Network, gradient_check
+from utils import Matrix
 
 
 def main() -> None:

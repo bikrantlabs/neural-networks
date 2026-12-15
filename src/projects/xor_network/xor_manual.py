@@ -3,7 +3,7 @@
 import math
 import random
 
-from neural_networks.matrix import Matrix
+from utils import Matrix
 
 
 def generate_random() -> float:

@@ -12,10 +12,9 @@ dependencies = [
 ]
 
 [project.scripts]
-neural-networks = "neural_networks:main"
-perceptron = "neural_networks.perceptron.main:main"
-perceptron_numpy = "neural_networks.perceptron.perceptron_numpy:main"
-xor = "neural_networks.xor_network.main:main"
+neural-networks = "projects:main"
+perceptron = "projects.perceptron.main:main"
+xor = "projects.xor_network.main:main"
 
 [tool.pyright]
 venvPath = "."
@@ -30,3 +29,6 @@ line-length = 88
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B"]
+
+[tool.uv.build-backend]
+module-name = ["core", "projects", "utils"]
