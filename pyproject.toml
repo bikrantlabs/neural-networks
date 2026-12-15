@@ -1,0 +1,32 @@
+[project]
+name = "neural-networks"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Bikrant", email = "bikrantjung1214@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.5.5",
+]
+
+[project.scripts]
+neural-networks = "neural_networks:main"
+perceptron = "neural_networks.perceptron.main:main"
+perceptron_numpy = "neural_networks.perceptron.perceptron_numpy:main"
+xor = "neural_networks.xor_network.main:main"
+
+[tool.pyright]
+venvPath = "."
+venv = ".venv"
+
+[build-system]
+requires = ["uv_build>=0.12.17,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.ruff]
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
